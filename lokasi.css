@@ -1,0 +1,108 @@
+/* lokasi.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Segoe UI',sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(120,80,255,.15), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(255,255,255,.05), transparent 25%),
+    linear-gradient(135deg,#050505,#0d0d0d,#111);
+  color:#fff;
+  overflow:hidden;
+}
+
+/* FULL PAGE */
+.lokasi-page{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:30px;
+}
+
+/* BOX */
+.lokasi-box{
+  width:100%;
+  max-width:520px;
+  text-align:center;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  backdrop-filter:blur(16px);
+  border-radius:28px;
+  padding:45px 35px;
+  box-shadow:0 20px 50px rgba(0,0,0,.35);
+  animation:fadeUp 1s ease;
+}
+
+/* TITLE */
+.lokasi-box h1{
+  font-size:42px;
+  font-weight:800;
+  letter-spacing:2px;
+  margin-bottom:28px;
+}
+
+/* ADDRESS */
+.alamat{
+  font-size:20px;
+  line-height:2;
+  color:#d8d8d8;
+  margin-bottom:35px;
+}
+
+/* BUTTON */
+.lokasi-box button{
+  padding:14px 28px;
+  border:none;
+  border-radius:30px;
+  background:#7c5cff;
+  color:#fff;
+  font-size:15px;
+  cursor:pointer;
+  transition:.3s ease;
+}
+
+.lokasi-box button:hover{
+  background:#9a82ff;
+  transform:translateY(-3px) scale(1.04);
+  box-shadow:0 12px 25px rgba(124,92,255,.35);
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(40px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+  .lokasi-box{
+    padding:30px 22px;
+  }
+
+  .lokasi-box h1{
+    font-size:30px;
+  }
+
+  .alamat{
+    font-size:16px;
+    line-height:1.8;
+  }
+
+  .lokasi-box button{
+    width:100%;
+  }
+
+}

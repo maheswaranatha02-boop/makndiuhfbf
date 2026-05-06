@@ -1,0 +1,129 @@
+/* karya.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Segoe UI',sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(120,80,255,.15), transparent 30%),
+    linear-gradient(135deg,#050505,#0f0f0f,#111);
+  color:white;
+}
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:30px;
+}
+
+.box{
+  width:100%;
+  max-width:900px;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  backdrop-filter:blur(16px);
+  border-radius:24px;
+  padding:40px;
+  animation:fadeUp 1s ease;
+}
+
+h1{
+  font-size:42px;
+  text-align:center;
+  margin-bottom:10px;
+}
+
+.desc{
+  text-align:center;
+  color:#bbb;
+  margin-bottom:35px;
+}
+
+.list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:rgba(255,255,255,.03);
+  border:1px solid rgba(255,255,255,.06);
+  border-radius:20px;
+  padding:25px;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 15px 30px rgba(120,80,255,.15);
+}
+
+.card h2{
+  font-size:22px;
+  margin-bottom:18px;
+}
+
+.card ul{
+  list-style:none;
+}
+
+.card li{
+  padding:10px 0;
+  border-bottom:1px solid rgba(255,255,255,.05);
+  color:#ddd;
+}
+
+.card li:last-child{
+  border-bottom:none;
+}
+
+button{
+  margin:35px auto 0;
+  display:block;
+  padding:14px 28px;
+  border:none;
+  border-radius:30px;
+  background:#7c5cff;
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+button:hover{
+  transform:scale(1.06);
+  background:#9a82ff;
+}
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(40px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@media(max-width:768px){
+
+h1{
+  font-size:30px;
+}
+
+.box{
+  padding:25px;
+}
+
+.card h2{
+  font-size:18px;
+}
+
+}

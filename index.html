@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GW MAH EMANG GOKIL</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="ansm.css">
+<link rel="stylesheet" href="logkamenu.css">
+
+</head>
+<!-- taruh sebelum </body> -->
+<script src="logikamenurvertikal.js"></script>
+<body>
+
+<img src="base logo.webp" class="logo">
+
+<nav id="topMenu">  
+  <button onclick="goToSection('hero')">Home</button>
+  <button onclick="goToSection('about')">About</button>
+  <button onclick="goToSection('motto')">Motto</button>
+  <button onclick="goToSection('social')">Social</button>
+  <button onclick="goToSection('contact')">Contact</button>
+</nav>
+
+<div class="sidebar">
+  <button class="menu-toggle" onclick="toggleSidebar()">☰ Menu</button>
+  <div class="sidebar-menu" id="sidebarMenu">
+    <button onclick="showMenu(); goToSection('hero')">Home</button>
+    <button onclick="location.href='hobi.html'">Hobi</button>
+    <button onclick="location.href='karya.html'">Karya</button>
+    <button onclick="location.href='lokasi.html'">Lokasi</button>
+    <button onclick="hideMenu(); goToSection('contact')">Kontak</button>
+  </div>
+</div>
+
+<section class="hero">
+  <img src="gwmahemgganteng.jpeg" class="profile">
+  <h1>Maheswara Natha Mandala</h1>
+  <h2>Mahes</h2>
+  <p>IT | Designer | Web Developer | Game Developer</p>
+  <div class="hero-badges">
+    <span class="badge">Web Development</span>
+    <span class="badge">Game Development</span>
+    <span class="badge">UI/UX Design</span>
+    <span class="badge">Linux / WSL</span>
+    <span class="badge">Figma</span>
+    <span class="badge">Godot Engine</span>
+  </div>
+</section>
+
+<section class="about">
+  <h2>About Me</h2>
+  <p class="about-intro">Saya suka teknologi, desain, coding, pria pecandu terminal, pecinta WSL, dan membuat game. Selalu penasaran dengan hal baru di dunia IT dan terus belajar setiap hari.</p>
+  <div class="about-grid">
+    <div class="about-box">
+      <h3>🛠 Stack Favorit</h3>
+      <ul>
+        <li>HTML · CSS · JavaScript</li>
+        <li>Python</li>
+        <li>Godot Engine</li>
+        <li>Figma</li>
+        <li>Linux / WSL</li>
+      </ul>
+    </div>
+    <div class="about-box">
+      <h3>Minat Utama</h3>
+      <ul>
+        <li>Frontend Development</li>
+        <li>Game Design & Development</li>
+        <li>UI/UX & Visual Design</li>
+        <li>System & Terminal Tools</li>
+      </ul>
+    </div>
+    <div class="about-box">
+      <h3>Sedang Belajar</h3>
+      <ul>
+        <li>Godot Engine lebih dalam</li>
+        <li>Backend & API</li>
+        <li>Animasi CSS lanjutan</li>
+        <li>Desain antarmuka interaktif</li>
+      </ul>
+    </div>
+  </div>
+  <p class="about-extra">Saya percaya teknologi dan seni bisa berjalan beriringan. Itulah kenapa saya selalu berusaha membuat sesuatu yang tidak hanya berfungsi, tapi juga enak dilihat.</p>
+</section>
+
+<section class="motto">
+  <h2>Moto Hidup</h2>
+  <p class="motto-big">Hidupku bahagia jika selalu bersepeda 🚴</p>
+  <p class="motto-desc">Bersepeda bukan hanya olahraga, tapi cara saya menjernihkan pikiran, menikmati perjalanan, dan menemukan ide-ide baru di tengah jalan. Setiap kayuhan adalah langkah kecil menuju versi terbaik diri sendiri.</p>
+  <div class="motto-grid">
+    <div class="motto-box">
+      <span class="motto-icon"></span>
+      <strong>Rutin Bersepeda</strong>
+      <span>Setiap pagi atau sore hari</span>
+    </div>
+    <div class="motto-box">
+      <span class="motto-icon"></span>
+      <strong>Tipe Sepeda</strong>
+      <span>Road bike & Fixie</span>
+    </div>
+    <div class="motto-box">
+      <span class="motto-icon"></span>
+      <strong>Manfaat Utama</strong>
+      <span>Pikiran jernih & ide segar</span>
+    </div>
+    <div class="motto-box">
+      <span class="motto-icon"></span>
+      <strong>Filosofi</strong>
+      <span>Bergerak = Bahagia</span>
+    </div>
+  </div>
+</section>
+
+<section class="social">
+  <h2>Sosial Media</h2>
+  <p class="social-intro">Temukan saya di berbagai platform. Jangan ragu untuk follow, connect, atau kirim pesan — saya selalu senang berkenalan dengan orang baru!</p>
+  <div class="social-list">
+    <div class="social-card">
+      <div class="social-icon">📸</div>
+      <div class="social-info">
+        <strong>Instagram</strong>
+        <span>Foto, desain & keseharian</span>
+      </div>
+      <a href="https://instagram.com/heswartha" target="_blank" class="social-link">@heswartha →</a>
+    </div>
+    <div class="social-card">
+      <div class="social-icon">🎵</div>
+      <div class="social-info">
+        <strong>TikTok</strong>
+        <span>Konten santai & kreativitas</span>
+      </div>
+      <div class="social-links-col">
+        <a href="https://tiktok.com/@agsagsagss" target="_blank" class="social-link">@agsagsagss →</a>
+        <a href="https://tiktok.com/@ngawiek" target="_blank" class="social-link">@ngawiek →</a>
+      </div>
+    </div>
+    <div class="social-card">
+      <div class="social-icon"></div>
+      <div class="social-info">
+        <strong>GitHub</strong>
+        <span>Project & kode open source</span>
+      </div>
+      <a href="https://github.com/" target="_blank" class="social-link">Lihat Repo →</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Kontak</h2>
+  <p class="contact-intro">Punya proyek seru, mau kolaborasi, atau sekadar ingin ngobrol soal teknologi dan desain? Hubungi saya lewat salah satu channel berikut:</p>
+  <div class="contact-list">
+    <div class="contact-card">
+      <div class="contact-icon">📱</div>
+      <div class="contact-info">
+        <strong>WhatsApp</strong>
+        <span>Respons cepat, cocok untuk diskusi awal</span>
+      </div>
+      <span class="contact-value">0822-4349-3544</span>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon"></div>
+      <div class="contact-info">
+        <strong>Instagram DM</strong>
+        <span>Untuk kolaborasi desain & kreatif</span>
+      </div>
+      <span class="contact-value">@Heswartha</span>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon"></div>
+      <div class="contact-info">
+        <strong>TikTok DM</strong>
+        <span>Kolaborasi konten & ide kreatif</span>
+      </div>
+      <span class="contact-value">@agsagsagss</span>
+    </div>
+  </div>
+  <div class="open-for">
+    <p>Terbuka untuk:</p>
+    <div class="open-badges">
+      <span class="badge">Freelance</span>
+      <span class="badge">Kolaborasi</span>
+      <span class="badge">Project Bersama</span>
+      <span class="badge">Ngobrol Santai</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Kontak: 0822-4349-3544</p>
+  <p>© 2026 Maheswara Natha Mandala</p>
+</footer>
+
+<script>
+function goToSection(className){
+  document.querySelector("."+className).scrollIntoView({behavior:"smooth"});
+}
+function hideMenu(){
+  document.getElementById("topMenu").style.display="none";
+}
+function showMenu(){
+  document.getElementById("topMenu").style.display="flex";
+}
+function toggleSidebar(){
+  let menu=document.getElementById("sidebarMenu");
+  menu.style.display=menu.style.display==="flex"?"none":"flex";
+}
+</script>
+</body>
+</html>
